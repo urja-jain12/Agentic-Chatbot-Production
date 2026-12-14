@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+
+# Ignore all SQLite database files
+*.db*
+notebooks/my_paper.pdf
+notebooks/my_paper.pdf
